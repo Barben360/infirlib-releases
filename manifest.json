@@ -1,9 +1,9 @@
 {
-  "derniereVersion": "1.33.0",
-  "derniereVersionCode": 1033000,
+  "derniereVersion": "1.34.0",
+  "derniereVersionCode": 1034000,
   "versionMinSupportee": "1.0.0",
   "versionMinSupporteeCode": 1000000,
-  "apkUrl": "https://github.com/Barben360/infirlib-releases/releases/download/v1.33.0/infirlib-1.33.0.apk",
-  "empreinteSha256Apk": "9c999dd8c3efc7b20725855a2028ac072e1f934e747ff8dc203db6b4d4eebadd",
-  "changelog": "- 🔒️ Migrer dans l'application les secrets laissés par flutter_secure_storage 9 et passer à la 11 (closes #581) (#588)\n- ✨ Ajouter « Envoyer une erreur de test » au menu développeur (closes #589) (#591)\n- 💚 Amorcer le cache Gradle des branches neuves par un instantané de main (closes #592) (#593)\n- ⬆️ Monter sentry_flutter en 10, flutter_timezone et mobile_scanner pour retirer trois avertissements KGP (refs #582) (#584)\n- 🔧 Brancher riverpod_lint sur le nouveau système de greffons d'analyse (closes #583) (#585)\n- 💚 Garder l'exécutable Android de Robolectric sur un volume de CI (closes #586) (#587)"
+  "apkUrl": "https://github.com/Barben360/infirlib-releases/releases/download/v1.34.0/infirlib-1.34.0.apk",
+  "empreinteSha256Apk": "e59eda9100f327cbf1837636d04051804d20195c2f8590031a3ebcac51aaec97",
+  "changelog": "- 🌐 Dire où vont les données depuis la sauvegarde serveur (#614)\n- ✨ Envoyer et recevoir par le serveur (phase 6) (#615)\n- ✨ Confirmer le kit par ses quatre premiers caractères (closes #612) (#613)\n- ✨ Sauvegarder sur le serveur et restaurer depuis lui (phase 5) (#610)\n- ✨ Relier l’app au compte serveur (phase 4) (#609)\n- 📝 Amender le contrat C1/C2 selon le serveur livré en phase 1 (#608)\n- 📝 Amender la spécification et SECURITE.md pour le modèle client/serveur (#606)\n- 📝 Fixer le design et le plan du passage au modèle client/serveur (#596)\n- 📝 Consigner la livraison vers Bugsink confirmée sur la release 1.33.0 (refs #582) (#595)"
 }
