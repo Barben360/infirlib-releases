@@ -1,9 +1,9 @@
 {
-  "derniereVersion": "1.34.0",
-  "derniereVersionCode": 1034000,
+  "derniereVersion": "1.35.0",
+  "derniereVersionCode": 1035000,
   "versionMinSupportee": "1.0.0",
   "versionMinSupporteeCode": 1000000,
-  "apkUrl": "https://github.com/Barben360/infirlib-releases/releases/download/v1.34.0/infirlib-1.34.0.apk",
-  "empreinteSha256Apk": "e59eda9100f327cbf1837636d04051804d20195c2f8590031a3ebcac51aaec97",
-  "changelog": "- 🌐 Dire où vont les données depuis la sauvegarde serveur (#614)\n- ✨ Envoyer et recevoir par le serveur (phase 6) (#615)\n- ✨ Confirmer le kit par ses quatre premiers caractères (closes #612) (#613)\n- ✨ Sauvegarder sur le serveur et restaurer depuis lui (phase 5) (#610)\n- ✨ Relier l’app au compte serveur (phase 4) (#609)\n- 📝 Amender le contrat C1/C2 selon le serveur livré en phase 1 (#608)\n- 📝 Amender la spécification et SECURITE.md pour le modèle client/serveur (#606)\n- 📝 Fixer le design et le plan du passage au modèle client/serveur (#596)\n- 📝 Consigner la livraison vers Bugsink confirmée sur la release 1.33.0 (refs #582) (#595)"
+  "apkUrl": "https://github.com/Barben360/infirlib-releases/releases/download/v1.35.0/infirlib-1.35.0.apk",
+  "empreinteSha256Apk": "4ec7248704e7e77d7ed5d011cd20b2431fa0425cee5fae1552563002eb58f45c",
+  "changelog": "- ♻️ Refondre l’envoi et la réception entre collègues (phase 9) (#621)\n- 📝 Concevoir la refonte des échanges entre collègues (#620)\n- 🐛 Ne lancer qu’un renouvellement du verrou de restauration à la fois (closes #617) (#618)"
 }
